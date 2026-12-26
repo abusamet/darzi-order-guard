@@ -1,0 +1,7 @@
+order_id,customer,phone,garment,qty,order_date,promised_date,stage,total_taka,advance_taka,fabric_yards,fabric_needed_yards,measurements,trial_date,event_date
+D-101,Rahim Uddin,01711000001,panjabi,2,2026-12-20,2026-12-28,stitching,2400,1200,5.5,2.75,"length=42;chest=40;sleeve=24;neck=15",,2026-12-30
+D-102,Fatema Begum,01822000002,three_piece,1,2026-12-21,2026-12-27,cutting,1800,900,3.0,3.5,"length=44;chest=102;waist=34;sleeve=22",,2026-12-30
+D-103,Karim Sheikh,01933000003,shirt,3,2026-12-22,2026-12-29,received,2100,0,6.0,2.0,"length=29;chest=41;sleeve=24;shoulder=18",,
+D-104,Nusrat Jahan,01644000004,blouse,1,2026-12-18,2026-12-26,finishing,900,900,1.0,1.0,"length=15;chest=36;waist=30;sleeve=11",,2026-12-30
+D-105,Arif Chowdhury,01555000005,panjabi,1,2026-12-15,2026-12-24,ready,1300,800,2.75,2.75,"length=43;chest=42;sleeve=25;neck=15.5",,
+D-106,Sharmin Akter,01366000006,salwar_kameez,2,2026-12-23,2027-01-05,received,3200,1600,7.0,3.5,"length=45;chest=38;waist=32;sleeve=22;salwar_length=38",,
