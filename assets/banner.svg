@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360">
+  <rect width="1280" height="360" fill="#0b1226"/>
+  <circle cx="1120" cy="60" r="190" fill="#13224d"/>
+  <circle cx="120" cy="330" r="150" fill="#101d42"/>
+  <text x="80" y="150" font-family="Verdana, sans-serif" font-size="72" font-weight="bold" fill="#f5c451">darzi-order-guard</text>
+  <text x="84" y="215" font-family="Verdana, sans-serif" font-size="30" fill="#dbe4ff">Will every Eid order actually be ready on time?</text>
+  <text x="84" y="270" font-family="Verdana, sans-serif" font-size="22" fill="#8fa3d9">Capacity queue &#183; measurement sanity &#183; fabric check &#183; balance due</text>
+  <text x="84" y="318" font-family="Verdana, sans-serif" font-size="18" fill="#5f74ad">by Abu Samet Ibna Haque &#183; MIT &#183; offline, zero dependencies</text>
+</svg>
