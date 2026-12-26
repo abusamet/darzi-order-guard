@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "darzi-order-guard"
+version = "0.1.0"
+description = "Offline tailor order audit: Eid capacity queue, measurement sanity, fabric and balance checks for Bangladesh darzi shops."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Abu Samet Ibna Haque" }]
+keywords = ["bangladesh", "tailor", "darzi", "eid", "small-business", "automation"]
+
+[project.scripts]
+darzi-order-guard = "darzi_order_guard.cli:main"
+
+[tool.setuptools]
+packages = ["darzi_order_guard"]
